@@ -1,0 +1,6 @@
+Order ID,Order Date,Customer ID,Product,Category,Region,Quantity,Unit Price
+1001,1/5/2026,C001,Laptop,Technology,South,1,900
+1002,1/7/2026,C002,Mouse,Technology,North,3,25
+1003,1/12/2026,C003,Desk,Furniture,East,1,250
+1004,2/3/2026,C001,Keyboard,Technology,South,2,45
+1005,2/10/2026,C004,Chair,Furniture,West,4,120
